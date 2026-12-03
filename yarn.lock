@@ -1044,10 +1044,10 @@
   resolved "https://registry.yarnpkg.com/@shikijs/vscode-textmate/-/vscode-textmate-10.1.0.tgz#de59840c1d9903b5f5732dbc7852437003d35f11"
   integrity sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==
 
-"@slidev/cli@53.2.0":
-  version "53.2.0"
-  resolved "https://registry.yarnpkg.com/@slidev/cli/-/cli-53.2.0.tgz#6d8d4f9cb2a10136a35c2812a845344428712cdf"
-  integrity sha512-P9pTBRJ75NfK4XQ6gahYE+t7Qky9N90x3oYCoJmv7wz7zsvzxGc6/eAj14745wD+Xe9zseLwhx2RrGHByGHqJQ==
+"@slidev/cli@53.2.1":
+  version "53.2.1"
+  resolved "https://registry.yarnpkg.com/@slidev/cli/-/cli-53.2.1.tgz#2a38041e78d4fabb84133b7b84278ec340120bf8"
+  integrity sha512-raQS+B4y3dvx8YP4Nb+1bZWI4reFnvn+WSTa4DaUBsF2r7wmxRH+kaqfOWZq+PpF5YzhsLAwOMO8JJ2iVTshMA==
   dependencies:
     "@antfu/ni" "^30.6.0"
     "@antfu/utils" "^9.3.0"
@@ -1062,9 +1062,9 @@
     "@shikijs/markdown-it" "^4.6.0"
     "@shikijs/twoslash" "^4.6.0"
     "@shikijs/vitepress-twoslash" "^4.6.0"
-    "@slidev/client" "53.2.0"
-    "@slidev/parser" "53.2.0"
-    "@slidev/types" "53.2.0"
+    "@slidev/client" "53.2.1"
+    "@slidev/parser" "53.2.1"
+    "@slidev/types" "53.2.1"
     "@unocss/extractor-mdc" "^66.13.0"
     "@unocss/reset" "^66.13.0"
     "@vitejs/plugin-vue" "^6.0.11"
@@ -1122,10 +1122,10 @@
     yargs "^18.2.0"
     zod "^4.6.7"
 
-"@slidev/client@53.2.0":
-  version "53.2.0"
-  resolved "https://registry.yarnpkg.com/@slidev/client/-/client-53.2.0.tgz#0e4aea89748af72e729c3cab42d87c6cff8f5378"
-  integrity sha512-Y+TbKvcopbnyMAuy0ithiMO8kDjDlTwKnx7YuMnWCKwChR1SjdcYy1emvvu65XhAbv8mp8N0rWwVN6YzEBqbDA==
+"@slidev/client@53.2.1":
+  version "53.2.1"
+  resolved "https://registry.yarnpkg.com/@slidev/client/-/client-53.2.1.tgz#c9789ef9bc25b9fb9d1f7a02c961ac1c389fbfde"
+  integrity sha512-FgP+WMs52LMHAQ9PAOf/6NkorUU1sDo0tG9lvW50Iev8xULEhturoF93bn+nFa9weW6ijsfFmeUpEQK+zFAIuw==
   dependencies:
     "@antfu/utils" "^9.3.0"
     "@fix-webm-duration/fix" "^1.0.1"
@@ -1136,9 +1136,9 @@
     "@shikijs/magic-move" "^4.6.0"
     "@shikijs/monaco" "^4.6.0"
     "@shikijs/vitepress-twoslash" "^4.6.0"
-    "@slidev/parser" "53.2.0"
+    "@slidev/parser" "53.2.1"
     "@slidev/rough-notation" "^0.1.0"
-    "@slidev/types" "53.2.0"
+    "@slidev/types" "53.2.1"
     "@typescript/ata" "^0.9.8"
     "@unhead/vue" "^3.5.3"
     "@unocss/extractor-mdc" "^66.13.0"
@@ -1168,13 +1168,13 @@
     vue-router "^5.5.3"
     yaml "^2.9.1"
 
-"@slidev/parser@53.2.0":
-  version "53.2.0"
-  resolved "https://registry.yarnpkg.com/@slidev/parser/-/parser-53.2.0.tgz#00abcc5bc093107f3f1a47571728994e34c451dc"
-  integrity sha512-DzjA2G27xwna4A4P5kKTdC1xj8Zpd+LYDMjR8hq13g6oLU6HhG2Q4i1ZeiFdC59ks0p3LlTQ3O8oV/YnfJRRhQ==
+"@slidev/parser@53.2.1":
+  version "53.2.1"
+  resolved "https://registry.yarnpkg.com/@slidev/parser/-/parser-53.2.1.tgz#09380f6ada6df7b1ad5e4b68cdb2c53cb3c6b569"
+  integrity sha512-xTRJt3lL+LLItaFR8F1AzJ8czEYeEZmqimQhNCKHQGNhrfSMFfrgSd3PhXVOvQGWJkWRkHiqu/AGdYxAKU6t/A==
   dependencies:
     "@antfu/utils" "^9.3.0"
-    "@slidev/types" "53.2.0"
+    "@slidev/types" "53.2.1"
     pathe "^2.0.3"
     yaml "^2.9.1"
 
@@ -1194,10 +1194,10 @@
     codemirror-theme-vars "^0.1.2"
     prism-theme-vars "^0.2.4"
 
-"@slidev/types@53.2.0":
-  version "53.2.0"
-  resolved "https://registry.yarnpkg.com/@slidev/types/-/types-53.2.0.tgz#00544c38276999df42c21c2fb0863f869b14545c"
-  integrity sha512-PgEZdz/MgbOCs0v2M9vmlCAJQCa9JwKlJJF7hGP08bXhPz6b4lisCHYnVVXE9bCx1fI47KQuz3Hu/QZxXUM4jg==
+"@slidev/types@53.2.1":
+  version "53.2.1"
+  resolved "https://registry.yarnpkg.com/@slidev/types/-/types-53.2.1.tgz#ba77fbbad6a51bac84bae7b5aa19af71dcf1d168"
+  integrity sha512-UMijZ95zzjokDXGHqhkY0sfVApddXSl9zOEk+2GECjvwOKd//dC8b7HNV8IVyE+mT0CV6i4xVRCAIaliSIpJGQ==
   dependencies:
     "@antfu/utils" "^9.3.0"
     "@shikijs/markdown-it" "^4.6.0"
