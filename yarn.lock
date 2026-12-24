@@ -1063,12 +1063,12 @@
   resolved "https://registry.yarnpkg.com/@shikijs/vscode-textmate/-/vscode-textmate-10.1.0.tgz#de59840c1d9903b5f5732dbc7852437003d35f11"
   integrity sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==
 
-"@slidev/addon-drawing@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-drawing/-/addon-drawing-53.5.1.tgz#858fc63db4d7e5156ad74fe0c79940d932ca7936"
-  integrity sha512-761+kqfAwOfjCnC6ZlVYY2fkZtmfXaxHZbw71DbVypnypE+Ijqa5yW1QI9mLDQtj4QmFqN26NRsB0RhvOcRPGQ==
+"@slidev/addon-drawing@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-drawing/-/addon-drawing-53.5.2.tgz#4e11b610644ee3a2dfdf09733329549ec61d3ef6"
+  integrity sha512-9X6VFc+fzV6oDtRsj1TdGbiiFkIkisKqS2fjpLqdTvk6pmzBGewb7la6q5ow7sVzr+YcoDbceZHJtr8RCVhq5A==
   dependencies:
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     "@vueuse/core" "^15.1.0"
     "@vueuse/math" "^15.1.0"
     drauu "^1.0.0"
@@ -1077,35 +1077,35 @@
     pathe "^2.0.3"
     vue "^3.5.47"
 
-"@slidev/addon-katex@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-katex/-/addon-katex-53.5.1.tgz#c768128cfa9513ec921ff053fd517f2257685bf4"
-  integrity sha512-edYHpafEi9tzqgKHtnOpT5696OAYx2O4qxdkP7EzOQZ3CXNDGI2TuSzWPf2LntdHzg3trJ98sYJfG3H60ayJ3g==
+"@slidev/addon-katex@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-katex/-/addon-katex-53.5.2.tgz#781601559beabad95085bb4307851f4d3c701b14"
+  integrity sha512-iLm2dtFhcuLTn9hIb8mhc3tG31PrAwx+aNG9l23T4V+sDekqysBUcvCKaz6OwPHiARNFrA/njGCAVZPtDPWMYA==
   dependencies:
-    "@slidev/parser" "53.5.1"
-    "@slidev/types" "53.5.1"
+    "@slidev/parser" "53.5.2"
+    "@slidev/types" "53.5.2"
     katex "^0.19.1"
     vue "^3.5.47"
 
-"@slidev/addon-mermaid@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-mermaid/-/addon-mermaid-53.5.1.tgz#73422cc9a95e08a1e881e9f8a361c83bd7c51778"
-  integrity sha512-MjsNSqjjwJd7l/x4MoQbhjK0WrO/wqCxMhqtj7eP16asuyYw2/WVVSVHyDsat1dxseu8EWtHXVpzQEad+/V0kA==
+"@slidev/addon-mermaid@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-mermaid/-/addon-mermaid-53.5.2.tgz#29eb465e5e746d38a78b9cd6fb9e5ea0f0a6934d"
+  integrity sha512-7U8wF1MnPXRP4gkiAtDSEwFJQ9ZreMxM760FOlcqrPZGaHOmu/bAahd/n1OFs6EWuhgZAs2HDqO9hk8mR1iGcg==
   dependencies:
     "@antfu/utils" "^9.3.0"
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     lz-string "^1.5.0"
     mermaid "^12.4.1"
     vue "^3.5.47"
 
-"@slidev/addon-monaco@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-monaco/-/addon-monaco-53.5.1.tgz#bf3a599896aa7ccb577ffa733ffec7cc01d37699"
-  integrity sha512-qvjbg04I8uNDEEZlUWmhiP5XPcoDXh33TK8jmSLFKE4yzk3sWrbTdXPp+qTto5UT4YT3d2MQeF0Hqs4raINBgw==
+"@slidev/addon-monaco@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-monaco/-/addon-monaco-53.5.2.tgz#f9679b6daed190fa7150cd88c4ed188ded849c5c"
+  integrity sha512-FreHxZd73LG0W0LqTfNZtBtjWd/99Pzz8xsk2iUHZkpA67mDnVv5mO0bNcxbwOQR6R3my7jjHlQcXGPd5EOPIQ==
   dependencies:
     "@antfu/utils" "^9.3.0"
     "@shikijs/monaco" "^4.6.1"
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     "@typescript/ata" "^0.9.8"
     "@vueuse/core" "^15.1.0"
     fast-glob "^3.3.3"
@@ -1117,58 +1117,58 @@
     vitefu "^1.1.4"
     vue "^3.5.47"
 
-"@slidev/addon-plantuml@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-plantuml/-/addon-plantuml-53.5.1.tgz#aef28251d9a1b84c397bce2908cbd12c55946b53"
-  integrity sha512-6qR4VxkqDcX15gleSRTr7OL+6HNMQdZH5Tkl4M0itpqFeaDuAoTSoysLpNo1GZP5igEMtef8d7nqPVJy4g0Wxw==
+"@slidev/addon-plantuml@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-plantuml/-/addon-plantuml-53.5.2.tgz#e5a09d9845e0cd183c44899a73eb158ff597e7e4"
+  integrity sha512-UruWrZEFCMBMAAPsPIWmS8Dz4ZC4v48B0ttuOuTF8qG1dc0mBezijgBTH/0xqEQd+buG9Vu5TYXUmj9dILPXpg==
   dependencies:
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     plantuml-encoder "^1.4.0"
     vue "^3.5.47"
 
-"@slidev/addon-pwa@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-pwa/-/addon-pwa-53.5.1.tgz#c948cbc077b80aaff4d337f328e607cee565920b"
-  integrity sha512-g3r3LnmUk8DS7WpwBGRQeYYMyMUIz2JI++Md/dEw7j+1PUe8QI1xoGck1v+YKSQVwE57wDKRqMtl7rdB1T83dQ==
+"@slidev/addon-pwa@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-pwa/-/addon-pwa-53.5.2.tgz#85df25e20cdeb2f1607addfc95571044f0d4a690"
+  integrity sha512-ryS9Gg1iPBskCrNOQkZ+dv2jMNdAbUoV1Gtf3oRe9jz37nQ9+lKRPg17KtVP0Ktq1im2LZjULj3Vc2KF1GzuYQ==
   dependencies:
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
 
-"@slidev/addon-recording@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-recording/-/addon-recording-53.5.1.tgz#9fa67efa4a10b721a57d6631a5223b4fc3730edc"
-  integrity sha512-wa8EmtfazL2jZlbuXV37oinmXVLCQSDTdjBBStZ93856CvpBCj6CNLfn6S+17KcpfI6A3YX2Ic51JLaJs7t/4A==
+"@slidev/addon-recording@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-recording/-/addon-recording-53.5.2.tgz#04979ae3451b980f52320ade5320511cc3c182d3"
+  integrity sha512-KkvCqrarXF0cDZcRk70jri4VzbIKiUnLx67vp88qcKmEHCoYYA0E9FrfNDVilyJakGtnmcXLnAfbt9wzxvEEuw==
   dependencies:
     "@antfu/utils" "^9.3.0"
     "@fix-webm-duration/fix" "^1.0.1"
     "@sapphi-red/web-noise-suppressor" "^0.4.2"
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     "@vueuse/core" "^15.1.0"
     recordrtc "^5.6.2"
     vue "^3.5.47"
 
-"@slidev/addon-twoslash@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-twoslash/-/addon-twoslash-53.5.1.tgz#801df151512396423a2dee82404c4a2f82bd9a17"
-  integrity sha512-LJTF7ZRtiQfPrh7I5N1MrCbj13Gb6g34V9H1Erk6+6BtLCOK8ucSLKPPa8ILYmQCoJt75tSMoM6K4uSPfdiRCg==
+"@slidev/addon-twoslash@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-twoslash/-/addon-twoslash-53.5.2.tgz#4e3d42eb28e91f313669fc7d8532e66f4331c7c6"
+  integrity sha512-tRI4viqvfEKaPsbasK//LT2iQhbY8utencmTzadY5+CALmfz+wYqEVlDoHkpaR0hUxxEq9L9fXJVcDHOuVhpoA==
   dependencies:
     "@shikijs/twoslash" "^4.6.1"
     "@shikijs/vitepress-twoslash" "^4.6.1"
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     typescript "^6.0.3"
     vue "^3.5.47"
 
-"@slidev/addon-vueuse-motion@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/addon-vueuse-motion/-/addon-vueuse-motion-53.5.1.tgz#b930e7f186609070882e2b820870ad2085fa358b"
-  integrity sha512-QyZ/UntSPLWVIXG4yXcdP44IIcz8ZIZHBKMmrOBmJ72whyv01Ev4pHK5KF5QpZpsUUu1UcXoNv07cZpjDd+IVA==
+"@slidev/addon-vueuse-motion@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/addon-vueuse-motion/-/addon-vueuse-motion-53.5.2.tgz#634b906507bd680fe1e38207d37602d9844024ab"
+  integrity sha512-6L2uVfVCwSXoE8CphBTQ1kVIwT8Q5af3qeM+FI/5rz7EnxKF3L4Y+Uxk7uYed13St/xq4hUeEaeJ4cjpQate+A==
   dependencies:
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     "@vueuse/motion" "^3.0.3"
 
-"@slidev/cli@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/cli/-/cli-53.5.1.tgz#f1b60d8ea6217384e052ce5a2ba583f1c068d1b2"
-  integrity sha512-t0RmyAxY6q+MkgXZchkTIr92mpQHjN0T2nlzhQcNAtbGWQeaJOglUQ0wgU+KnmKkVi3K9rfG8koLaVDed6F/cg==
+"@slidev/cli@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/cli/-/cli-53.5.2.tgz#a1300769e2ae094742eead43e7b4a943f21d864b"
+  integrity sha512-2YTUmjKqDBBhWmhzk8GzrFgbh1XeQnEjwh0ukI4BcV8K48icNqVCxHLBq5oVs0jvjQBCl0X2fQw9pRYg6aZxPA==
   dependencies:
     "@antfu/ni" "^30.6.0"
     "@antfu/utils" "^9.3.0"
@@ -1178,19 +1178,19 @@
     "@modelcontextprotocol/node" "^2.1.2"
     "@modelcontextprotocol/server" "^2.5.0"
     "@shikijs/magic-move" "^4.6.1"
-    "@slidev/addon-drawing" "53.5.1"
-    "@slidev/addon-katex" "53.5.1"
-    "@slidev/addon-mermaid" "53.5.1"
-    "@slidev/addon-monaco" "53.5.1"
-    "@slidev/addon-plantuml" "53.5.1"
-    "@slidev/addon-pwa" "53.5.1"
-    "@slidev/addon-recording" "53.5.1"
-    "@slidev/addon-twoslash" "53.5.1"
-    "@slidev/addon-vueuse-motion" "53.5.1"
-    "@slidev/client" "53.5.1"
-    "@slidev/export" "53.5.1"
-    "@slidev/parser" "53.5.1"
-    "@slidev/types" "53.5.1"
+    "@slidev/addon-drawing" "53.5.2"
+    "@slidev/addon-katex" "53.5.2"
+    "@slidev/addon-mermaid" "53.5.2"
+    "@slidev/addon-monaco" "53.5.2"
+    "@slidev/addon-plantuml" "53.5.2"
+    "@slidev/addon-pwa" "53.5.2"
+    "@slidev/addon-recording" "53.5.2"
+    "@slidev/addon-twoslash" "53.5.2"
+    "@slidev/addon-vueuse-motion" "53.5.2"
+    "@slidev/client" "53.5.2"
+    "@slidev/export" "53.5.2"
+    "@slidev/parser" "53.5.2"
+    "@slidev/types" "53.5.2"
     "@unocss/extractor-mdc" "^66.14.0"
     "@unocss/reset" "^66.14.0"
     "@vitejs/plugin-vue" "^6.1.1"
@@ -1240,10 +1240,10 @@
     yargs "^18.2.1"
     zod "^4.6.7"
 
-"@slidev/client@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/client/-/client-53.5.1.tgz#cdd2c058924f566b566a95a9d06ce5e849012b49"
-  integrity sha512-MFJHilzhzboQ35yIbNB7In3PtiVs5deB3LBr87w3j2NXUklCz0Qy3kP7JjDvgdbz1jnyIl4oI3XTZNSrjtoZdA==
+"@slidev/client@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/client/-/client-53.5.2.tgz#f754ab9ceccf8d8688e6e626f0046aa0607832fa"
+  integrity sha512-zDNfi77eTy3WXbx1IftJto+tMO5g1xEegYDbbbQwjJb3hcoWPmmMatdyItiV9SU2zUvkeDz2CNY+bl1ZrZC2eQ==
   dependencies:
     "@antfu/utils" "^9.3.0"
     "@iconify-json/carbon" "^1.2.30"
@@ -1251,9 +1251,9 @@
     "@iconify-json/svg-spinners" "^1.2.4"
     "@shikijs/engine-javascript" "^4.6.1"
     "@shikijs/magic-move" "^4.6.1"
-    "@slidev/parser" "53.5.1"
+    "@slidev/parser" "53.5.2"
     "@slidev/rough-notation" "^0.1.0"
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     "@unhead/vue" "^3.5.5"
     "@unocss/extractor-mdc" "^66.14.0"
     "@unocss/preset-mini" "^66.14.0"
@@ -1275,15 +1275,15 @@
     vue-router "^5.7.1"
     yaml "^2.9.1"
 
-"@slidev/export@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/export/-/export-53.5.1.tgz#940eb4a62b392c1a9477c74a1d1eaf91ce23dfab"
-  integrity sha512-ZxNL3Vp6x6hXixL5aLxSZgCJif16R54Qx1BC+jalAKVHZkKP3wpu/F9SL08r84aXBJJJuw6zMKzeJgvfb7ImFQ==
+"@slidev/export@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/export/-/export-53.5.2.tgz#0e66643d5856df4b94b33cef43b69023b9582526"
+  integrity sha512-DO5yYOqpjp/NkaVVnZOZC5SsIObupCCPFeDNVZ4p3Fx1YhVOFvF3zTxgKfN0mC5I0VX7YqCDmIYqmu0XcyTizw==
   dependencies:
     "@antfu/utils" "^9.3.0"
     "@lillallol/outline-pdf" "^4.0.0"
-    "@slidev/parser" "53.5.1"
-    "@slidev/types" "53.5.1"
+    "@slidev/parser" "53.5.2"
+    "@slidev/types" "53.5.2"
     ansis "^4.5.0"
     cli-progress "^3.12.0"
     mlly "^1.8.2"
@@ -1292,13 +1292,13 @@
     pptxgenjs "^4.0.1"
     resolve-global "^2.0.0"
 
-"@slidev/parser@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/parser/-/parser-53.5.1.tgz#665e01f28a026edb5d27c289263fb7144b0c558e"
-  integrity sha512-yiSgV1fhcK6f4TNCqHmwGblmT8liraPcpERpVwtfoErC1SFFoxmPt3N+GEa1gNopHO/jjZ+G+PlvijE9HU9+pA==
+"@slidev/parser@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/parser/-/parser-53.5.2.tgz#a681cd4381ba62a104ae5162a07faf6ed94c5183"
+  integrity sha512-pg+Mmab5VlAqIac5C0Zm1+yoNorMuyZrisvU6N5LBt/YCj3hArHpKbZu0XrBjGOhBYrupH0+94LfoFCEOyZy0w==
   dependencies:
     "@antfu/utils" "^9.3.0"
-    "@slidev/types" "53.5.1"
+    "@slidev/types" "53.5.2"
     pathe "^2.0.3"
     yaml "^2.9.1"
 
@@ -1318,10 +1318,10 @@
     codemirror-theme-vars "^0.1.2"
     prism-theme-vars "^0.2.4"
 
-"@slidev/types@53.5.1":
-  version "53.5.1"
-  resolved "https://registry.yarnpkg.com/@slidev/types/-/types-53.5.1.tgz#0f8cc71dc7be521f07245aef6ddca49af10e6fd9"
-  integrity sha512-DA404laDPwFrvxG7IINKyJa8AejJYi+mQbR/WC57d4BYO2xffTsDsQbYnps3EMtx/3IbbX6pJ4oIMIkh0WuNLg==
+"@slidev/types@53.5.2":
+  version "53.5.2"
+  resolved "https://registry.yarnpkg.com/@slidev/types/-/types-53.5.2.tgz#dd075994eb8e064245d286e0f6efe7e65074e37e"
+  integrity sha512-X40vOjvLwKYtPZ281pLU/fJnsq4jNLPsz0InOWeNs8CsBXFumiUOPHVLoG1SXgsyvMGSsYBNoUdaqbOcSo/4WA==
   dependencies:
     "@antfu/utils" "^9.3.0"
     "@vitejs/plugin-vue" "^6.1.1"
